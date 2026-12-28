@@ -1,8 +1,7 @@
-# GOAL: Learn How do SCCM to Intune Migration 
-
+# GOAL: Learn How do SCCM 
 ## About the Project.
 
-I'm an aspiring sysadmin trying to teach myself how to execute an SCCM-to-Intune migration. I want to learn from full on prem to using co-management as the bridge to full cloud (or not if there are limitations I do not yet know). I want to learn SCCM with a ground up approach to really understand current environmets before going into cloud. I'll build the MECM environment and learn the console hands on(e.g. App deployment, security baselines, compliance policies, software updates). Then figure out how to migrate all of this existing infrastructure to the cloud. I'll explore pain points along the way to gain the knowledge that could be applied at scale for a Small to Medium Business (SMB) environment.
+I'm an aspiring sysadmin trying to teach myself how to execute an SCCM-to-Intune migration. I want to learn from full on prem to using co-management as the bridge to full cloud (or not if there are limitations I do not yet know). I want to learn SCCM with a ground up approach to really understand current environmets before going into cloud. I'll build the MECM environment and learn the console hands on(e.g. App deployment, security baselines, compliance policies, software updates). Then in the future figure out how to migrate all of this existing infrastructure to the cloud. I'll explore pain points along the way to gain the knowledge that could be applied at scale for a Small to Medium Business (SMB) environment.
 
 
 ---
